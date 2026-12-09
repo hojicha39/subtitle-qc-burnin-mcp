@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/subtitle-qc-burnin-mcp",
+  "title": "Subtitle QC, SRT/VTT Repair & FFmpeg Burn-In",
+  "description": "Netflix/YouTube/Shorts subtitle QC (CPS/CPL/overlaps), SRT/VTT repair & FFmpeg caption burn-in.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/subtitle-qc-burnin-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/subtitle-qc-burnin-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/subtitle-qc"
+    }
+  ]
+}
