@@ -5,7 +5,7 @@ Hosted remote MCP server on Apify for deterministic subtitle QA (Netflix/BBC/You
 - **Hosted Remote MCP Endpoint:** `https://mcp.apify.com/?tools=alpery/subtitle-qc-burnin-mcp`
 - **Apify Store:** https://apify.com/alpery/subtitle-qc-burnin-mcp
 - **Docs & Live Page:** https://hojicha39.github.io/subtitle-qc-burnin-mcp/
-- **Glama Connector:** https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srt-vtt-repair-and-burn-in
+- **Glama Connector:** https://glama.ai/mcp/connectors/com.apify.mcp/subtitle-qc-cps-validator-srtvtt-repair-and-burn-in
 
 ## Quick MCP Client Config (Claude Desktop / Cursor / Windsurf)
 
