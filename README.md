@@ -1,5 +1,7 @@
 # Subtitle QC, CPS Validator, SRT/VTT Repair & Burn-In MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hojicha39-subtitle-qc-burnin-mcp-4c9d096a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hojicha39-subtitle-qc-burnin-mcp-4c9d096a)
+
 Hosted remote MCP server on Apify for deterministic subtitle QA (Netflix/BBC/YouTube/Shorts CPS, CPL, line-count, overlaps & timing checks), auto-repair with time-shift/FPS drift correction, SRT/WebVTT/ASS export, and FFmpeg `libass` caption burn-in with signed download URLs.
 
 - **Hosted Remote MCP Endpoint:** `https://mcp.apify.com/?tools=alpery/subtitle-qc-burnin-mcp`
